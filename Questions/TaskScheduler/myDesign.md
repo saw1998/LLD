@@ -1,0 +1,4 @@
+
+# TaskType <Enum>
+- ONETIME
+- RECURRING

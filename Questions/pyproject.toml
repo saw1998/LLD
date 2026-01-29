@@ -1,0 +1,14 @@
+[project]
+name = "questions"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.128.0",
+    "ipykernel>=7.1.0",
+    "pydantic[email]>=2.12.5",
+    "singleton-base>=1.2.4",
+    "singletonize>=1.1.2",
+    "uvicorn>=0.40.0",
+]
